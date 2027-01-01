@@ -1,0 +1,12 @@
+variant,unit,n_players,mean_diff,ci_low,ci_high,d_z,players_up,wilcoxon_p
+"PRIMARY: rest = 5th percentile, first 12 min, mean",pct points,10,4.277,2.67,6.013,1.535,10.0,0.002
+Rest = 10th percentile,pct points,10,4.173,2.606,5.809,1.535,10.0,0.002
+Rest = 20th percentile,pct points,10,4.025,2.525,5.592,1.539,10.0,0.002
+First 10 minutes only,pct points,10,4.124,2.559,5.696,1.542,9.0,0.004
+First 8 minutes only,pct points,10,4.045,2.597,5.523,1.626,9.0,0.004
+Minutes 4 to 12 only (after the old baseline),pct points,10,4.583,2.935,6.354,1.549,10.0,0.002
+Median instead of mean heart rate,pct points,10,3.934,2.485,5.475,1.533,9.0,0.004
+Raw mean heart rate in bpm (no rest level used),bpm,10,3.195,1.939,4.52,1.439,10.0,0.002
+pros only (5 players),pct points,5,3.684,1.132,6.474,1.04,5.0,0.062
+amateurs only (5 players),pct points,5,4.87,3.498,6.518,2.425,5.0,0.062
+"Mixed model, all 89 matches (controls for communication)",pct points,10,4.348,0.31,8.387,,,0.035

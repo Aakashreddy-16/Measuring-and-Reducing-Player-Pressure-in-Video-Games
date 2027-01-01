@@ -1,0 +1,5 @@
+assumption,d_z,players_needed_80pct_power,with_5pct_for_wilcoxon
+pilot estimate,1.53,6,6
+lower end of pilot 95% CI,1.01,10,11
+half the pilot estimate,0.77,16,17
+moderate effect (0.5),0.5,34,36

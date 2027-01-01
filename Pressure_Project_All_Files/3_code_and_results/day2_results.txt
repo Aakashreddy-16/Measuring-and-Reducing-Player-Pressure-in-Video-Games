@@ -1,0 +1,22 @@
+Table: 110 player-matches | HR measured: 89 | GSR: 110 | survey: 109
+
+=== Real opponents minus bots, compared WITHIN each player (unit of analysis = player) ===
+                              metric  n_players   bots   real  mean_diff  players_up  wilcoxon_p
+           Mental load (survey, 1-5)         10  1.200  3.380      2.180          10       0.002
+        EDA peaks/min (3% threshold)         10  0.981  0.970     -0.011           7       0.846
+        EDA peaks/min (1% threshold)         10  1.652  1.700      0.047           6       0.770
+        EDA peaks/min (5% threshold)         10  0.693  0.654     -0.039           6       0.922
+HR_Pressure % (first-4-min baseline)         10  0.353  1.709      1.357           6       0.193
+     HR vs player's own rest level %         10 12.959 18.208      5.249          10       0.002
+        Mean HR after baseline (bpm)         10 83.738 87.609      3.871          10       0.002
+      HR baseline, first 4 min (bpm)         10 83.559 86.266      2.708           9       0.010
+        Self-rated performance (1-5)         10  4.440  3.290     -1.150           0       0.002
+                Match duration (min)         10 15.855 28.356     12.501          10       0.002
+
+=== Team differences against REAL opponents (player means; 5 pros vs 5 amateurs) ===
+mental_load              amateurs    3.73 (n=5) | pros    3.03 (n=5) | Mann-Whitney p = 0.203
+eda_peaks_per_min        amateurs    0.99 (n=5) | pros    0.95 (n=5) | Mann-Whitney p = 0.690
+hr_pressure_mean         amateurs    2.50 (n=5) | pros    0.92 (n=5) | Mann-Whitney p = 0.548
+hr_vs_player_rest_pct    amateurs   22.21 (n=5) | pros   14.20 (n=5) | Mann-Whitney p = 0.056
+
+Saved: pressure_table.csv, paired_comparison.csv, plots/*.png

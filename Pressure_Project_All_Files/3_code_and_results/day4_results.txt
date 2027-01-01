@@ -1,0 +1,61 @@
+Player-match table: 110 rows | 12-min HR available: 89 | 12-min EDA: 110
+
+=== (2) Real opponents minus bots, same-length 12-minute window, compared within each player ===
+                                metric  n_players     bots     real  mean_diff  players_up  wilcoxon_p
+HR vs own rest level %  (first 12 min)         10   12.639   16.916      4.277          10       0.002
+         EDA peaks/min  (first 12 min)         10    0.935    0.911     -0.024           5       0.922
+Mental load 1-5  (survey, whole match)         10    1.200    3.380      2.180          10       0.002
+                 Kills  (first 12 min)         10    6.540    1.533     -5.007           0       0.002
+                Deaths  (first 12 min)         10    0.700    1.867      1.167          10       0.002
+                   KDA  (first 12 min)         10   10.322    1.983     -8.338           0       0.002
+                        Gold at 12 min         10 5849.400 3791.700  -2057.700           0       0.002
+              Minions killed at 12 min         10   61.320   56.200     -5.120           2       0.232
+        Gold per minute  (whole match)         10  520.568  352.564   -168.004           0       0.002
+                    KDA  (whole match)         10   14.124    3.116    -11.008           0       0.002
+            Self-rated performance 1-5         10    4.440    3.290     -1.150           0       0.002
+
+=== (3) Within each player and condition: do matches with higher arousal go worse? (exploratory) ===
+  hr_vs_rest_12  vs gold_12           [all      ] rho = +0.01  p = 0.913  n = 89
+  hr_vs_rest_12  vs gold_12           [real only] rho = -0.11  p = 0.461  n = 47
+  hr_vs_rest_12  vs cs_12             [all      ] rho = -0.27  p = 0.012  n = 89
+  hr_vs_rest_12  vs cs_12             [real only] rho = -0.34  p = 0.019  n = 47
+  hr_vs_rest_12  vs kda_12            [all      ] rho = +0.19  p = 0.078  n = 89
+  hr_vs_rest_12  vs kda_12            [real only] rho = -0.06  p = 0.684  n = 47
+  hr_vs_rest_12  vs deaths_12         [all      ] rho = -0.13  p = 0.221  n = 89
+  hr_vs_rest_12  vs deaths_12         [real only] rho = -0.07  p = 0.648  n = 47
+  hr_vs_rest_12  vs performance_self  [all      ] rho = +0.12  p = 0.265  n = 88
+  hr_vs_rest_12  vs performance_self  [real only] rho = +0.03  p = 0.836  n = 46
+  eda_peaks_12   vs gold_12           [all      ] rho = +0.08  p = 0.429  n = 110
+  eda_peaks_12   vs gold_12           [real only] rho = +0.18  p = 0.169  n = 60
+  eda_peaks_12   vs cs_12             [all      ] rho = -0.03  p = 0.759  n = 110
+  eda_peaks_12   vs cs_12             [real only] rho = +0.10  p = 0.444  n = 60
+  eda_peaks_12   vs kda_12            [all      ] rho = +0.13  p = 0.180  n = 110
+  eda_peaks_12   vs kda_12            [real only] rho = +0.11  p = 0.401  n = 60
+  eda_peaks_12   vs deaths_12         [all      ] rho = +0.09  p = 0.335  n = 110
+  eda_peaks_12   vs deaths_12         [real only] rho = +0.20  p = 0.134  n = 60
+  eda_peaks_12   vs performance_self  [all      ] rho = +0.08  p = 0.424  n = 109
+  eda_peaks_12   vs performance_self  [real only] rho = +0.10  p = 0.467  n = 59
+
+=== (4) Event-locked physiology (response = change from the 10 to 5 s before the event) ===
+  HR  after own death: mean response +5..+20 s = +0.92 bpm (players up: 5/10, Wilcoxon p = 0.275) | bots: 69 events, 10 players | real: 305 events, 10 players
+  HR  after own kill : mean response +5..+20 s = +1.08 bpm (players up: 9/10, Wilcoxon p = 0.006) | bots: 390 events, 10 players | real: 255 events, 10 players
+  GSR after own death: mean response +5..+20 s = -0.45 % (players up: 3/10, Wilcoxon p = 0.557) | bots: 79 events, 10 players | real: 391 events, 10 players
+  GSR after own kill : mean response +5..+20 s = -0.38 % (players up: 3/10, Wilcoxon p = 0.322) | bots: 473 events, 10 players | real: 317 events, 10 players
+
+=== (5) Heart rate vs how uneven the game is (slope = change in HR elevation, percentage points, per 1 SD of relative gold gap, controlling for game minute; NEGATIVE = closer game, higher HR) ===
+  vs real: mean slope = -0.11 pp per SD | players with negative slope: 5/10 | Wilcoxon p = 0.922 | 47 player-matches
+  vs bots: mean slope = -0.00 pp per SD | players with negative slope: 6/10 | Wilcoxon p = 0.625 | 37 player-matches
+  mixed model, real matches only (random intercept per player-match): rel_gap coef = -15.05 (95% CI -28.21 to -1.88), p = 0.025  [minute-to-minute data are autocorrelated, so this p-value is optimistic]
+
+=== (6) Mixed-effects models: outcome ~ opponent_real + communication, random intercept per player ===
+                            model       outcome     term      coef    ci_low   ci_high     p   n  players  warnings
+                     real vs bots hr_vs_rest_12 opp_real     4.348     0.310     8.387 0.035  89       10         0
+                     real vs bots  eda_peaks_12 opp_real    -0.022    -0.186     0.143 0.796 110       10         0
+                     real vs bots   mental_load opp_real     2.157     1.806     2.509 0.000 109       10         7
+                     real vs bots       gold_12 opp_real -2059.233 -2354.122 -1764.345 0.000 110       10         0
+                     real vs bots        kda_12 opp_real    -8.374    -9.628    -7.121 0.000 110       10         0
+won vs lost (real opponents only) hr_vs_rest_12      won     0.948    -6.655     8.552 0.807  47       10         0
+won vs lost (real opponents only)  eda_peaks_12      won     0.122    -0.153     0.397 0.385  60       10         0
+won vs lost (real opponents only)   mental_load      won    -1.019    -1.620    -0.418 0.001  59       10         0
+
+Saved: performance_table.csv, window12_comparison.csv, closeness_slopes.csv, mixed_models.csv, plots/event_locked.png, plots/closeness_slopes.png, plots/window12_paired.png

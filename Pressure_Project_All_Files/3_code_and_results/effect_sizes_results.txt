@@ -1,0 +1,36 @@
+=== Headline effects: real minus bots, per-player differences (bootstrap 95% CI) ===
+                                       measure  n_players  mean_diff  ci_low  ci_high   d_z  players_up  wilcoxon_p
+Heart rate vs own rest level (%, first 12 min)         10       4.28    2.70     5.91  1.53          10        0.00
+           EDA peaks per minute (first 12 min)         10      -0.02   -0.14     0.08 -0.12           5        0.92
+         Mental load (survey 1-5, whole match)         10       2.18    1.79     2.61  3.09          10        0.00
+
+=== Robustness of the heart-rate effect (percentage points unless stated) ===
+                                           variant       unit  n_players  mean_diff  ci_low  ci_high  d_z  players_up  wilcoxon_p
+PRIMARY: rest = 5th percentile, first 12 min, mean pct points         10       4.28    2.67     6.01 1.53          10        0.00
+                            Rest = 10th percentile pct points         10       4.17    2.61     5.81 1.53          10        0.00
+                            Rest = 20th percentile pct points         10       4.03    2.52     5.59 1.54          10        0.00
+                             First 10 minutes only pct points         10       4.12    2.56     5.70 1.54           9        0.00
+                              First 8 minutes only pct points         10       4.05    2.60     5.52 1.63           9        0.00
+     Minutes 4 to 12 only (after the old baseline) pct points         10       4.58    2.93     6.35 1.55          10        0.00
+                 Median instead of mean heart rate pct points         10       3.93    2.49     5.48 1.53           9        0.00
+   Raw mean heart rate in bpm (no rest level used)        bpm         10       3.19    1.94     4.52 1.44          10        0.00
+                             pros only (5 players) pct points          5       3.68    1.13     6.47 1.04           5        0.06
+                         amateurs only (5 players) pct points          5       4.87    3.50     6.52 2.42           5        0.06
+
+Leave-one-player-out: mean difference ranges 3.76 to 4.74 (all 10 omissions positive: True); players with a positive difference: 10/10
+Mixed model (for transparency): 4.35 pp, 95% CI 0.31 to 8.39, p = 0.035 (wider than the bootstrap because it weights individual matches and uses a model-based interval)
+
+=== Do the three measures agree? (within player and condition, match-to-match) ===
+    measure_a    measure_b  spearman_rho     p   n
+hr_vs_rest_12 eda_peaks_12         0.105 0.328  89
+hr_vs_rest_12  mental_load        -0.092 0.395  88
+ eda_peaks_12  mental_load        -0.096 0.322 109
+
+=== Players needed (paired design, alpha = 0.05, 80% power) ===
+               assumption  d_z  players_needed_80pct_power  with_5pct_for_wilcoxon
+           pilot estimate 1.53                           6                       6
+lower end of pilot 95% CI 1.01                          10                      11
+  half the pilot estimate 0.77                          16                      17
+    moderate effect (0.5) 0.50                          34                      36
+
+Saved: effect_sizes.csv, robustness.csv, sample_size.csv, plots/paired_core.png, plots/robustness_forest.png

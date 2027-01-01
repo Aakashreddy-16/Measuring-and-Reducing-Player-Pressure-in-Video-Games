@@ -1,0 +1,11 @@
+metric,n_players,bots,real,mean_diff,players_up,wilcoxon_p
+"Mental load (survey, 1-5)",10,1.2,3.38,2.18,10,0.002
+EDA peaks/min (3% threshold),10,0.9812,0.9699,-0.0113,7,0.8457
+EDA peaks/min (1% threshold),10,1.6524,1.6998,0.0475,6,0.7695
+EDA peaks/min (5% threshold),10,0.6927,0.6535,-0.0391,6,0.9219
+HR_Pressure % (first-4-min baseline),10,0.3525,1.7095,1.3569,6,0.1934
+HR vs player's own rest level %,10,12.9594,18.2079,5.2486,10,0.002
+Mean HR after baseline (bpm),10,83.7375,87.6088,3.8712,10,0.002
+"HR baseline, first 4 min (bpm)",10,83.5587,86.2663,2.7077,9,0.0098
+Self-rated performance (1-5),10,4.44,3.29,-1.15,0,0.002
+Match duration (min),10,15.855,28.3556,12.5006,10,0.002

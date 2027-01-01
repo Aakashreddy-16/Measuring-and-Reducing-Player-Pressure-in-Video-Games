@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+eSports_Sensors_Dataset/
+.DS_Store

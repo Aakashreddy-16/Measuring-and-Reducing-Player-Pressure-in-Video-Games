@@ -1,0 +1,12 @@
+metric,n_players,bots,real,mean_diff,players_up,wilcoxon_p
+HR vs own rest level %  (first 12 min),10,12.6392,16.9159,4.2767,10,0.002
+EDA peaks/min  (first 12 min),10,0.9346,0.911,-0.0236,5,0.9219
+"Mental load 1-5  (survey, whole match)",10,1.2,3.38,2.18,10,0.002
+Kills  (first 12 min),10,6.54,1.5333,-5.0067,0,0.002
+Deaths  (first 12 min),10,0.7,1.8667,1.1667,10,0.002
+KDA  (first 12 min),10,10.3217,1.9833,-8.3383,0,0.002
+Gold at 12 min,10,5849.4,3791.7,-2057.7,0,0.002
+Minions killed at 12 min,10,61.32,56.2,-5.12,2,0.2324
+Gold per minute  (whole match),10,520.5681,352.5637,-168.0044,0,0.002
+KDA  (whole match),10,14.1237,3.1157,-11.008,0,0.002
+Self-rated performance 1-5,10,4.44,3.29,-1.15,0,0.002

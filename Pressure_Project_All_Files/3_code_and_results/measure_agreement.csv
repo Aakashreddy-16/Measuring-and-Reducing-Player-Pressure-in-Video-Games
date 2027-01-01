@@ -1,0 +1,4 @@
+measure_a,measure_b,spearman_rho,p,n
+hr_vs_rest_12,eda_peaks_12,0.105,0.328,89
+hr_vs_rest_12,mental_load,-0.092,0.395,88
+eda_peaks_12,mental_load,-0.096,0.322,109

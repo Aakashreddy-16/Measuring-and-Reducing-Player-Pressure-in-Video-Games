@@ -1,0 +1,4 @@
+measure,n_players,mean_diff,ci_low,ci_high,d_z,players_up,wilcoxon_p
+"Heart rate vs own rest level (%, first 12 min)",10,4.277,2.7,5.91,1.535,10,0.002
+EDA peaks per minute (first 12 min),10,-0.024,-0.14,0.085,-0.123,5,0.922
+"Mental load (survey 1-5, whole match)",10,2.18,1.793,2.61,3.087,10,0.002

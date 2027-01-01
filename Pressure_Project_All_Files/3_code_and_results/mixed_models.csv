@@ -1,0 +1,9 @@
+model,outcome,term,coef,ci_low,ci_high,p,n,players,warnings
+real vs bots,hr_vs_rest_12,opp_real,4.3483,0.3096,8.387,0.0348,89,10,0
+real vs bots,eda_peaks_12,opp_real,-0.0216,-0.1858,0.1426,0.7962,110,10,0
+real vs bots,mental_load,opp_real,2.1573,1.8058,2.5089,0.0,109,10,2
+real vs bots,gold_12,opp_real,-2059.2333,-2354.1219,-1764.3448,0.0,110,10,0
+real vs bots,kda_12,opp_real,-8.3744,-9.6281,-7.1207,0.0,110,10,0
+won vs lost (real opponents only),hr_vs_rest_12,won,0.9483,-6.6555,8.552,0.8069,47,10,0
+won vs lost (real opponents only),eda_peaks_12,won,0.1219,-0.1534,0.3971,0.3855,60,10,0
+won vs lost (real opponents only),mental_load,won,-1.0192,-1.6204,-0.418,0.0009,59,10,0

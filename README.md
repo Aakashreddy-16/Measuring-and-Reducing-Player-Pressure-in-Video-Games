@@ -21,12 +21,11 @@ Competitive games log outcomes and telemetry (wins, losses, KDA, gold), yet rare
 
 ```text
 Pressure_Project_All_Files/                       # Workspace root
+├── .gitignore                                    # Ignores Python/pytest caches & unbundled dataset dir
 ├── README.md                                     # Master project documentation (this file)
-├── ADDITIONAL_PROJECT.pdf                        # Beginner-friendly measurement & intervention guide
 ├── end_term_evaluation.pptx                      # Final 10-slide End-Term Evaluation presentation (no Future Work slide)
 ├── mid_evaluation_presentation.pptx              # 9-slide Midterm Evaluation presentation with speaker notes
 └── Pressure_Project_All_Files/
-    ├── README_FIRST.md                           # Quick navigation guide to project subfolders
     ├── 1_presentations/
     │   ├── end_term_evaluation_final_10_slides.pptx      # Final 10-slide end-term deck
     │   ├── end_term_presentation.pptx                    # Extended 16-slide reference deck
@@ -35,7 +34,7 @@ Pressure_Project_All_Files/                       # Workspace root
     │   │   └── first_light_theme_deck_10_slides_superseded.pptx
     │   └── screenshots/                          # Genuine live Streamlit Tab 3 captures (01..06_*.png)
     ├── 2_guides_pdf/
-    │   ├── player_pressure_guide.pdf             # Method & literature guide (same SHA-256 as ADDITIONAL_PROJECT.pdf)
+    │   ├── player_pressure_guide.pdf             # Method & literature guide
     │   └── player_pressure_measurement_guide.pdf # Step-by-step pressure index & research design guide
     ├── 3_code_and_results/
     │   ├── config.py                             # Centralized pipeline & intervention parameters
@@ -233,7 +232,6 @@ Open `http://localhost:8501` in your browser and follow [`DEMO_SCRIPT.md`](Press
 ---
 
 ## 7. Additional Documentation
-- [`Pressure_Project_All_Files/README_FIRST.md`](Pressure_Project_All_Files/README_FIRST.md) — Folder-by-folder map of the submission bundle
 - [`Pressure_Project_All_Files/3_code_and_results/README.md`](Pressure_Project_All_Files/3_code_and_results/README.md) — Code-level guide, outputs summary & methodology notes
 - [`Pressure_Project_All_Files/3_code_and_results/DEMO_SCRIPT.md`](Pressure_Project_All_Files/3_code_and_results/DEMO_SCRIPT.md) — Live demo speaking points
 - [`Pressure_Project_All_Files/3_code_and_results/VIVA_PREP.md`](Pressure_Project_All_Files/3_code_and_results/VIVA_PREP.md) — Defense Q&A with exact statistics and methodological caveats
